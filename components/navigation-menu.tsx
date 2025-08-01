@@ -97,7 +97,7 @@ export default function NavigationMenu({
   };
 
   return (
-    <nav className="space-y-4">
+    <nav className="space-y-6">
       {/* Main Navigation Group */}
       <motion.div
         variants={containerVariants}
@@ -107,7 +107,7 @@ export default function NavigationMenu({
         <h3 className="text-xs font-bold uppercase text-gray-400 mb-4 px-3 tracking-wider">
           Main Menu
         </h3>
-        <div className="space-y-2">
+        <div className="space-y-3">
           {mainMenuItems.map((item) => {
             const Icon = item.icon;
             const isActive = currentPage === item.id;
@@ -158,10 +158,10 @@ export default function NavigationMenu({
         initial="hidden"
         animate="visible"
       >
-        <h3 className="text-xs font-bold uppercase text-gray-400 mb-2 px-3 tracking-wider">
+        <h3 className="text-xs font-bold uppercase text-gray-400 mb-2 pt-6 px-3 tracking-wider">
           Regional Insights
         </h3>
-        <div className="space-y-1">
+        <div className="space-y-2">
           {regionalMenuItems.map((item) => {
             const Icon = item.icon;
             return (
@@ -188,7 +188,7 @@ export default function NavigationMenu({
         Footer is now absolutely positioned at the bottom of the sidebar.
         The parent <nav> must have relative or flex column + min-h-screen for this to work.
       */}
-      <div className="flex-1 shrink-0 mt-auto p-6 border-t border-gray-200 dark:border-gray-700 pt-4 pb-4 text-center text-xs text-gray-400 dark:text-gray-500 bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl">
+      <div className="absolute bottom-2 left-0 right-0 flex-1 shrink-0 mt-auto p-6 px-2 border-t border-gray-200 dark:border-gray-700 pt-4 pb-4 text-center text-xs text-gray-400 dark:text-gray-500 bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl">
         <p>
           Developed by{" "}
           <a
@@ -200,7 +200,7 @@ export default function NavigationMenu({
             Shpetim Haxhiu
           </a>
         </p>
-        <p>© 2025 Shpetim Haxhiu - All rights reserved</p>
+        <p>© 2025 AgroData - All rights reserved</p>
       </div>
     </nav>
   );
